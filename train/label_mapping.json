@@ -1,0 +1,30 @@
+{
+  "0": {
+    "en": "angry",
+    "pt": "Raiva"
+  },
+  "1": {
+    "en": "disgust",
+    "pt": "Nojo"
+  },
+  "2": {
+    "en": "fear",
+    "pt": "Medo"
+  },
+  "3": {
+    "en": "happy",
+    "pt": "Felicidade"
+  },
+  "4": {
+    "en": "neutral",
+    "pt": "Neutral"
+  },
+  "5": {
+    "en": "sad",
+    "pt": "Tristeza"
+  },
+  "6": {
+    "en": "surprise",
+    "pt": "Surpresa"
+  }
+}

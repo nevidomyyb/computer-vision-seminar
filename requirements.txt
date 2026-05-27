@@ -1,0 +1,22 @@
+# ─── Core ─────────────────────────────────────────────────────────────────────
+# TensorFlow — Apple Silicon ARM64, Python 3.11/3.12
+# tensorflow-metal usa a GPU do M-series (opcional mas acelera ~3x o treino)
+tensorflow>=2.16.0
+# tensorflow-metal não é compatível com tf>=2.16 ainda — descomentar só se souber a versão certa
+
+# ─── Visão Computacional ──────────────────────────────────────────────────────
+opencv-python>=4.8.0
+
+# ─── Dados / Ciência ──────────────────────────────────────────────────────────
+numpy>=1.26.0          # TF 2.16+ requer numpy >=1.26
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# ─── Visualização ─────────────────────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+Pillow>=10.0.0
+
+# ─── Utilitários ──────────────────────────────────────────────────────────────
+kaggle>=1.6.0
+tqdm>=4.66.0

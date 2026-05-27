@@ -1,0 +1,70 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+
+# ─── Ambientes virtuais ────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Jupyter Notebooks ────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── Dados / Datasets ─────────────────────────────────────────────────────────
+# Arrays numpy gerados localmente
+*.npy
+*.npz
+
+# Datasets baixados (Kaggle etc.)
+train/data/
+*.zip
+*.tar.gz
+*.csv
+*.h5
+
+# ─── Modelos treinados ────────────────────────────────────────────────────────
+*.keras
+*.h5
+*.pb
+*.tflite
+*.onnx
+saved_model/
+
+# Histórico e checkpoints de treino
+train/training_history.json
+train/training_curves.png
+checkpoints/
+logs/
+
+# ─── Resultados / Outputs ─────────────────────────────────────────────────────
+results/
+
+# ─── Kaggle ───────────────────────────────────────────────────────────────────
+kaggle.json
+.kaggle/
+
+# ─── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ─── IDEs ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── Variáveis de ambiente ────────────────────────────────────────────────────
+.env
+.env.local
